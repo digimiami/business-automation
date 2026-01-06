@@ -10,13 +10,13 @@ export interface Lead {
   location?: string
   painPoint?: string
   personalizedMessage?: string
-  metadata?: Record<string, any>
+  metadata?: Record<string, unknown>
 }
 
 export async function generateCompetitorLeads(
   competitorName: string,
-  keywords: string,
-  filters: { companySize?: string; industry?: string }
+  _keywords: string,
+  _filters: { companySize?: string; industry?: string }
 ): Promise<Lead[]> {
   // Simulate API call delay
   await new Promise(resolve => setTimeout(resolve, 3000))
@@ -76,7 +76,7 @@ export async function generateCompetitorLeads(
 export async function generateExpiredListingLeads(
   zipCode: string,
   propertyType: string,
-  dateRange: string
+  _dateRange: string
 ): Promise<Lead[]> {
   await new Promise(resolve => setTimeout(resolve, 3000))
 

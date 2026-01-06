@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import { motion } from 'framer-motion'
 import { ArrowLeft, Download, Star, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 import Button from '@/components/Button'
@@ -185,7 +184,7 @@ export default function ReviewMinerPage() {
                   <Star className="w-16 h-16 text-white/20 mx-auto mb-4" />
                   <h3 className="text-xl font-bold text-white mb-2">Ready to Mine Review Pain Points?</h3>
                   <p className="text-white/60">
-                    Enter your service type and location above, and we'll analyze competitor reviews,<br />
+                    Enter your service type and location above, and we&apos;ll analyze competitor reviews,<br />
                     extract specific pain points, and generate personalized outreach messages.
                   </p>
                 </div>

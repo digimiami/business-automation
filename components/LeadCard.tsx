@@ -1,6 +1,5 @@
 import { Lead } from '@/lib/ai'
-import { Copy, Mail, Phone, MapPin, MessageSquare } from 'lucide-react'
-import { useState } from 'react'
+import { Copy, Mail, Phone, MapPin } from 'lucide-react'
 import toast from 'react-hot-toast'
 
 interface LeadCardProps {
@@ -8,13 +7,9 @@ interface LeadCardProps {
 }
 
 export default function LeadCard({ lead }: LeadCardProps) {
-  const [copied, setCopied] = useState(false)
-
   const copyToClipboard = (text: string, type: string) => {
     navigator.clipboard.writeText(text)
-    setCopied(true)
     toast.success(`${type} copied to clipboard!`)
-    setTimeout(() => setCopied(false), 2000)
   }
 
   return (

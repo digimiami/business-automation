@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import { motion } from 'framer-motion'
 import { ArrowLeft, Download, Home, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 import Button from '@/components/Button'
@@ -202,7 +201,7 @@ export default function ExpiredReactivatorPage() {
                   <Home className="w-16 h-16 text-white/20 mx-auto mb-4" />
                   <h3 className="text-xl font-bold text-white mb-2">Ready to Reactivate Expired Listings?</h3>
                   <p className="text-white/60">
-                    Enter a ZIP code above and we'll find expired listings,<br />
+                    Enter a ZIP code above and we&apos;ll find expired listings,<br />
                     research property owners, and generate personalized reactivation pitches.
                   </p>
                 </div>

@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import { motion } from 'framer-motion'
 import { ArrowLeft, Download, TrendingUp, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 import Button from '@/components/Button'
@@ -199,7 +198,7 @@ export default function CompetitorHunterPage() {
                   <TrendingUp className="w-16 h-16 text-white/20 mx-auto mb-4" />
                   <h3 className="text-xl font-bold text-white mb-2">Ready to Hunt Competitor Customers?</h3>
                   <p className="text-white/60">
-                    Enter a competitor name above and we'll find companies using them,<br />
+                    Enter a competitor name above and we&apos;ll find companies using them,<br />
                     identify pain points, and generate personalized outreach messages.
                   </p>
                 </div>
